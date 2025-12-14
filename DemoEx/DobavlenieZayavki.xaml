@@ -1,0 +1,78 @@
+﻿<Window x:Class="DemoEx.DobavlenieZayavki"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DemoEx"
+        mc:Ignorable="d"
+        Title="Главная страница" Height="900" Width="1600"
+        WindowStartupLocation="CenterScreen" 
+        FontFamily="Bahnschrift Light SemiCondensed">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="150"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Background="#BBDCFA" Orientation="Horizontal">
+            <Image Source="/Resources/Новые технологии.ico" Margin="15"/>
+            <Button Name="MainWindowButton" Content="Главная страница" Margin="7, 15" FontSize="20" Width="250" Background="#0C4882" Foreground="#FFFFFF" Click="MainWindow_Click"/>
+            <Button Name="ZayavkiPartnerovButton" Content="Заявки партнеров" Margin="7, 15" FontSize="20" Width="250" Background="#0C4882" Foreground="#FFFFFF" Click="ZayavkiPartnerov_Click"/>
+            <Button Name="RedaktirovanieSozdanieZayavkiButton" Content="Добавление|редактирование заявки" Margin="7, 15" FontSize="20" Width="250" Background="#0C4882" Foreground="#FFFFFF" Click="RedaktirovanieSozdanieZayavki_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Row="1">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Тип партнера:" FontSize="20" Margin="15" Width="200"/>
+                <ComboBox Width="100"  FontSize="20" Margin="15" Name="TipPartneraComboBox">
+                    <ComboBoxItem Content="ООО"/>
+                    <ComboBoxItem Content="ЗАО"/>
+                    <ComboBoxItem Content="ПАО"/>
+                    <ComboBoxItem Content="ОАО"/>
+                </ComboBox>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Наименование:" FontSize="20" Margin="15" Width="200"/>
+                <TextBox Name="NaimenovaniePartneraTextBox" FontSize="20" Margin="15" Width="400"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Директор:" FontSize="20" Margin="15" Width="200"/>
+                <TextBox Name="DirektorTextBox" FontSize="20" Margin="15" Width="400"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Адрес:" FontSize="20" Margin="15" Width="200"/>
+                <TextBox Name="YuridicheskiiAdresPartneraTextBox" FontSize="20" Margin="15" Width="400"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Електронная почта:" FontSize="20" Margin="15" Width="200"/>
+                <TextBox Name="ElPochtaPartneraTextBox" FontSize="20" Margin="15" Width="400"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Телефон:" FontSize="20" Margin="15" Width="200"/>
+                <TextBox Name="TelephonPartneraTextBox" FontSize="20" Margin="15" Width="400"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Рейтинг:" FontSize="20" Margin="15" Width="200"/>
+                <TextBox Name="ReitingTextBox" FontSize="20" Margin="15" Width="400"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Продукция:" FontSize="20" Margin="15" Width="200"/>
+                <ComboBox Width="400"  FontSize="20" Margin="15" Name="ProdukciyaComboBox" SelectionChanged="ProdukciyaComboBox_SelectionChanged">
+                </ComboBox>
+                <TextBlock Name="MinStoimostTextBlock" Text="Стоимость за единицу:" FontSize="20" Margin="15" Width="400"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Количество продукции:" FontSize="20" Margin="15" Width="200"/>
+                    <TextBox Name="KolvoProdukciiTextBox" FontSize="20" Margin="15" Width="400"/>
+                </StackPanel>
+                <!--<StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Стоимость за единицу:" FontSize="20" Margin="15" Width="400"/>
+                    <TextBlock Text="Общая стоимость:" FontSize="20" Margin="15" Width="400"/>
+                </StackPanel>-->
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Button Name="SohranenieButton" Content="Сохранить" Margin="7, 15" FontSize="20" Width="250" Height="100" Background="#0C4882" Foreground="#FFFFFF" HorizontalAlignment="Left" VerticalAlignment="Top" Click="Sohranenie_Click"/>
+                <Button Name="OtmenenieButton" Content="Отменить" Margin="7, 15" FontSize="20" Width="250" Height="100" Background="#0C4882" Foreground="#FFFFFF" HorizontalAlignment="Left" VerticalAlignment="Top" Click="Otmenenie_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

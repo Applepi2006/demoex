@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|e:\\\u043F\u0440\u0438\u043B_\u04323_\u043A\u043E\u0434 09.02.07-2-2025-\u043F\u0443\\demoex\\demoex\\methods\\methods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|solutionrelative:demoex\\methods\\methods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|e:\\\u043F\u0440\u0438\u043B_\u04323_\u043A\u043E\u0434 09.02.07-2-2025-\u043F\u0443\\demoex\\demoex\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|solutionrelative:demoex\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|e:\\\u043F\u0440\u0438\u043B_\u04323_\u043A\u043E\u0434 09.02.07-2-2025-\u043F\u0443\\demoex\\demoex\\redaktirovaniezayavki.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|solutionrelative:demoex\\redaktirovaniezayavki.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|e:\\\u043F\u0440\u0438\u043B_\u04323_\u043A\u043E\u0434 09.02.07-2-2025-\u043F\u0443\\demoex\\demoex\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|solutionrelative:demoex\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|e:\\\u043F\u0440\u0438\u043B_\u04323_\u043A\u043E\u0434 09.02.07-2-2025-\u043F\u0443\\demoex\\demoex\\models\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|solutionrelative:demoex\\models\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|e:\\\u043F\u0440\u0438\u043B_\u04323_\u043A\u043E\u0434 09.02.07-2-2025-\u043F\u0443\\demoex\\demoex\\dobavleniezayavki.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|solutionrelative:demoex\\dobavleniezayavki.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|e:\\\u043F\u0440\u0438\u043B_\u04323_\u043A\u043E\u0434 09.02.07-2-2025-\u043F\u0443\\demoex\\demoex\\dobavlenieredaktirovaniezayavki.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|solutionrelative:demoex\\dobavlenieredaktirovaniezayavki.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|e:\\\u043F\u0440\u0438\u043B_\u04323_\u043A\u043E\u0434 09.02.07-2-2025-\u043F\u0443\\demoex\\demoex\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{85069D3E-3914-4213-8507-83238A0AD849}|DemoEx\\DemoEx.csproj|solutionrelative:demoex\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Context.cs",
+              "DocumentMoniker": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\Models\\Context.cs",
+              "RelativeDocumentMoniker": "DemoEx\\Models\\Context.cs",
+              "ToolTip": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\Models\\Context.cs",
+              "RelativeToolTip": "DemoEx\\Models\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:51:12.003Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Methods.cs",
+              "DocumentMoniker": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\Methods\\Methods.cs",
+              "RelativeDocumentMoniker": "DemoEx\\Methods\\Methods.cs",
+              "ToolTip": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\Methods\\Methods.cs",
+              "RelativeToolTip": "DemoEx\\Methods\\Methods.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAIwCIBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:38:48.785Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DemoEx\\MainWindow.xaml",
+              "ToolTip": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\MainWindow.xaml",
+              "RelativeToolTip": "DemoEx\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T17:41:45.994Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\App.config",
+              "RelativeDocumentMoniker": "DemoEx\\App.config",
+              "ToolTip": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\App.config",
+              "RelativeToolTip": "DemoEx\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-10T06:59:25.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RedaktirovanieZayavki.xaml.cs",
+              "DocumentMoniker": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\RedaktirovanieZayavki.xaml.cs",
+              "RelativeDocumentMoniker": "DemoEx\\RedaktirovanieZayavki.xaml.cs",
+              "ToolTip": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\RedaktirovanieZayavki.xaml.cs",
+              "RelativeToolTip": "DemoEx\\RedaktirovanieZayavki.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T18:58:23.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DemoEx\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "DemoEx\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T18:58:13.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DobavlenieZayavki.xaml.cs",
+              "DocumentMoniker": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\DobavlenieZayavki.xaml.cs",
+              "RelativeDocumentMoniker": "DemoEx\\DobavlenieZayavki.xaml.cs",
+              "ToolTip": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\DobavlenieZayavki.xaml.cs",
+              "RelativeToolTip": "DemoEx\\DobavlenieZayavki.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T18:58:07.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DobavlenieRedaktirovanieZayavki.xaml.cs",
+              "DocumentMoniker": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\DobavlenieRedaktirovanieZayavki.xaml.cs",
+              "RelativeDocumentMoniker": "DemoEx\\DobavlenieRedaktirovanieZayavki.xaml.cs",
+              "ToolTip": "E:\\\u041F\u0440\u0438\u043B_\u04123_\u041A\u041E\u0414 09.02.07-2-2025-\u041F\u0423\\DemoEx\\DemoEx\\DobavlenieRedaktirovanieZayavki.xaml.cs",
+              "RelativeToolTip": "DemoEx\\DobavlenieRedaktirovanieZayavki.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T18:57:56.953Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
